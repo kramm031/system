@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Healthfort - Sign Up</title>
+    <link rel="stylesheet" href="../css file/styles.css">
+    <link rel="stylesheet" href="../css file/styles.signup.css">
+</head>
+<body class="signup">
+    <div class="container">
+        <section class="form-card" aria-label="Sign up form">
+            <h2>Sign Up</h2>
+            <form id="signup-form">
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit">Register</button>
+            </form>
+
+            <p style="margin-top:12px">
+                Already have an account? <a href="login.html" class="small-link">Login</a>
+            </p>
+            <p style="margin-top:8px">
+                <a href="index.html" class="small-link">Back to Welcome</a>
+            </p>
+        </section>
+    </div>
+
+    <!-- page scripts (common first, then page-specific) -->
+    <script src="../js/auth-common.js"></script>
+    <script src="../js/signup.js"></script>
+</body>
+</html>

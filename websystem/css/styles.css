@@ -1,0 +1,175 @@
+/* ---------------------------
+   HOMEPAGE STYLES (moved from styles.index.css)
+   These rules apply when <body class="home"> is used.
+   --------------------------- */
+:root{
+    --purple-50: #faf5ff;
+    --purple-100:#f3e8ff;
+    --purple-200:#e9d5ff;
+    --accent: #7c3aed;
+    --accent-dark: #5b21b6;
+    --muted: #6b7280;
+    --card-bg: #ffffff;
+    --glass: rgba(255,255,255,0.85);
+    --shadow-1: 0 6px 20px rgba(11,7,30,0.06);
+    --shadow-2: 0 12px 34px rgba(11,7,30,0.08);
+    --sidebar-w: 260px;
+}
+
+/* Layout */
+body.home {
+    background: linear-gradient(180deg, var(--purple-50), #fff);
+    color: #0f172a;
+    min-height: 100vh;
+}
+.app-layout{
+    display:flex;
+    gap:28px;
+    padding:24px;
+}
+
+/* Sidebar */
+.sidebar{
+    width:var(--sidebar-w);
+    background: linear-gradient(180deg, rgba(124,58,237,0.06), rgba(124,58,237,0.02));
+    border-radius:14px;
+    padding:18px;
+    box-shadow: var(--shadow-1);
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+.brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+.brand .mark{
+    width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;
+    box-shadow: 0 8px 28px rgba(124,58,237,0.08);
+}
+.sidebar .nav{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+.nav a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:10px 12px;
+    border-radius:10px;
+    color:var(--accent-dark);
+    text-decoration:none;
+    font-weight:600;
+}
+.nav a.active{
+    background: linear-gradient(90deg,var(--accent),var(--accent-dark));
+    color:#fff;
+    box-shadow: 0 10px 26px rgba(124,58,237,0.10);
+}
+
+/* Main column */
+.main {
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+/* Topbar */
+.topbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:10px 16px;
+    background: var(--card-bg);
+    border-radius:12px;
+    box-shadow: var(--shadow-1);
+}
+.topbar .left{ display:flex; align-items:center; gap:12px; }
+.topbar .icons{ display:flex; gap:10px; align-items:center; }
+
+/* Hero */
+.hero{
+    border-radius:12px;
+    padding:28px;
+    display:flex;
+    gap:28px;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.82)),
+        radial-gradient(800px 300px at 10% 20%, rgba(124,58,237,0.06), transparent 10%),
+        linear-gradient(90deg, rgba(124,58,237,0.04), transparent 30%);
+    box-shadow: var(--shadow-2);
+}
+.hero .left{ flex:1; }
+.hero h1{
+    margin:0 0 8px;
+    font-size:28px;
+    letter-spacing:-0.02em;
+}
+.hero p.lead{ margin:0 0 18px; color:var(--muted); font-size:15px; }
+.hero .cta{ display:flex; gap:12px; align-items:center; }
+.btn-ghost-soft{
+    background:transparent;border:1px solid rgba(15,23,42,0.06);padding:10px 14px;border-radius:10px;color:var(--accent-dark);
+}
+
+/* Right visual */
+.hero .visual{
+    width:360px;
+    height:180px;
+    border-radius:10px;
+    background: linear-gradient(135deg, rgba(124,58,237,0.06), rgba(124,58,237,0.02));
+    display:flex;align-items:center;justify-content:center;color:var(--accent-dark);
+    box-shadow: 0 16px 36px rgba(11,7,30,0.06);
+}
+
+/* Features grid */
+.features{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:18px;
+}
+.feature-card{
+    padding:18px;
+    border-radius:12px;
+    background: var(--card-bg);
+    box-shadow: 0 10px 30px rgba(11,7,30,0.04);
+}
+.feature-card h3{ margin:0 0 8px; font-size:16px; }
+.feature-card p{ margin:0; color:var(--muted); font-size:14px; }
+
+/* CTA band */
+.cta-band{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:16px;
+    border-radius:10px;
+    background: linear-gradient(90deg, rgba(124,58,237,0.04), rgba(124,58,237,0.01));
+    box-shadow: var(--shadow-1);
+}
+
+/* Footer */
+.site-footer{
+    padding:14px;
+    text-align:center;
+    color:var(--muted);
+    font-size:13px;
+}
+
+/* Responsive */
+@media (max-width:1100px){
+    .features{grid-template-columns:repeat(2,1fr)}
+    .hero .visual{width:260px;height:160px}
+}
+@media (max-width:760px){
+    .app-layout{flex-direction:column;padding:16px;}
+    .sidebar{width:100%;flex-direction:row;align-items:center;justify-content:space-between;padding:12px;}
+    .main{order:2}
+    .hero{flex-direction:column}
+    .features{grid-template-columns:1fr}
+    .hero .visual{width:100%;height:180px}
+}

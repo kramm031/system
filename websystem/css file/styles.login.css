@@ -1,0 +1,12 @@
+/* Styles specific to the login page */
+body.login{
+    /* subtle, calm background */
+    background-image: linear-gradient(180deg, rgba(248,250,252,0.9), rgba(236,246,243,0.9));
+    background-attachment: fixed;
+}
+body.login .form-card{
+    background: rgba(255,255,255,0.9);
+    box-shadow: 0 10px 28px rgba(2,6,23,0.08);
+    border: 1px solid rgba(2,6,23,0.03);
+}
+body.login .form-card h2{margin-top:0}
