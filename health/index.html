@@ -1,0 +1,145 @@
+<?php session_start(); ?>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Healthfort Lying-In Clinic</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    /* Landing-specific tweaks (kept here for easy copy/paste) */
+    .hero {
+      display:flex;
+      gap:28px;
+      align-items:center;
+      justify-content:space-between;
+      max-width:1100px;
+      margin:36px auto;
+    }
+    .hero-left { flex:1; }
+    .hero-right { width:420px; }
+    .hero .title { font-size:34px; margin:0 0 8px; color:#0b3d91; }
+    .hero .lead { color:#374151; margin-bottom:18px; line-height:1.5 }
+    .quick-actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:14px }
+    .card-row { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:16px; margin:28px 0; }
+    .info-card { background:#fff;padding:18px;border-radius:12px;box-shadow:0 8px 26px rgba(11,61,145,0.06) }
+    .section-title{font-size:20px;margin:0 0 10px;color:#0b3d91}
+    .mv-box { background:#fff;padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(16,24,40,0.06); }
+    .core-values { display:flex;gap:8px;flex-wrap:wrap }
+    .value-pill { background:#f1f5ff;padding:8px 12px;border-radius:999px;font-weight:700;color:#0b3d91;border:1px solid #e6eefb }
+    @media(max-width:900px){
+      .hero{flex-direction:column;align-items:stretch}
+      .hero-right{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <header style="background:#0b3d91;color:#fff;padding:14px 22px">
+    <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between">
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:48px;height:48px;border-radius:10px;background:#fff;color:#0b3d91;display:flex;align-items:center;justify-content:center;font-weight:800">HF</div>
+        <div>
+          <div style="font-weight:800">HEALTHFORT Lying-In Clinic</div>
+          <div style="font-size:13px;opacity:.9">Prenatal · Postnatal · Deliveries · Consultations</div>
+        </div>
+      </div>
+
+      <nav style="display:flex;gap:12px;align-items:center">
+        <a href="index.php" style="color:#fff;text-decoration:none">Home</a>
+        <a href="login.php" style="color:#fff;text-decoration:none">Staff Login</a>
+        <a href="patients.php" style="color:#fff;text-decoration:none">Patients</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <div class="info-card">
+          <h1 class="title">Compassionate maternity care — from pregnancy to delivery</h1>
+          <p class="lead">
+            Healthfort Lying-In Clinic offers trusted prenatal and postnatal services, safe deliveries,
+            and hands-on consultation from experienced doctors and nurses. We focus on safety,
+            quality, and a caring environment for mothers and newborns.
+          </p>
+
+          <div class="quick-actions">
+            <a class="btn" href="register.php" style="background:#0b3d91;color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none">Register Staff</a>
+            <a class="btn" href="patients.php" style="background:#f3f4f6;color:#0b3d91;padding:10px 14px;border-radius:10px;text-decoration:none">View Patients</a>
+            <a class="btn" href="appointments.php" style="background:#f3f4f6;color:#0b3d91;padding:10px 14px;border-radius:10px;text-decoration:none">Appointments</a>
+          </div>
+        </div>
+
+        <div class="card-row" style="margin-top:18px">
+          <div class="mv-box">
+            <h3 class="section-title">Mission</h3>
+            <p style="margin:0;line-height:1.5;font-size:14px;color:#374151">
+              At HEALTHFORT LYING-IN CLINIC, our mission is to boost the health of individuals and ensure the safety of pregnant mothers and their newborn during pregnancy, to delivery until their discharge from our facility, free from complications. Our goal is to offer quality care and services that set community standards, exceed patient's expectations and are provided in a clean, caring, convenient, cost-effective and accessible manner.
+            </p>
+          </div>
+
+          <div class="mv-box">
+            <h3 class="section-title">Vision</h3>
+            <p style="margin:0;line-height:1.5;font-size:14px;color:#374151">
+              HEALTHFORT LYING-IN CLINIC shall be a premiere health care clinic and lying-in facility in the heart of the south. It will transform the culture of health care by producing a healthy and productive community by providing quality and safe health care and newborn delivery to its surrounding communities. It aims to be a household name as it gains the trust and confidence of individuals and their families.
+            </p>
+          </div>
+
+          <div class="mv-box">
+            <h3 class="section-title">Core Values</h3>
+            <div class="core-values" style="margin-top:8px">
+              <div class="value-pill">SAFETY</div>
+              <div class="value-pill">HONESTY</div>
+              <div class="value-pill">LOYALTY</div>
+              <div class="value-pill">QUALITY</div>
+              <div class="value-pill">EFFICIENCY</div>
+              <div class="value-pill">COST-EFFECTIVE</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- user-supplied image path; will be converted to url -->
+        <img alt="clinic photo" src="/mnt/data/42603233-c46a-4005-8902-b89a61fb8dbe.png" style="width:100%;border-radius:12px;object-fit:cover;box-shadow:0 12px 34px rgba(11,61,145,0.12)">
+      </div>
+    </section>
+
+    <section style="max-width:1100px;margin:30px auto;padding:0 18px">
+      <div style="display:flex;gap:18px;flex-wrap:wrap">
+        <div class="info-card" style="flex:1;min-width:300px">
+          <h3 style="margin-top:0">Our Services</h3>
+          <ul style="margin:8px 0 0 18px;color:#374151">
+            <li>Prenatal check-ups & monitoring</li>
+            <li>Normal and assisted deliveries</li>
+            <li>Postnatal mother & newborn follow-up</li>
+            <li>Consultations and referral coordination</li>
+            <li>Vaccination & newborn screening</li>
+          </ul>
+        </div>
+
+        <div class="info-card" style="flex:1;min-width:300px">
+          <h3 style="margin-top:0">Why choose Healthfort?</h3>
+          <ul style="margin:8px 0 0 18px;color:#374151">
+            <li>Experienced doctors and skilled nurses</li>
+            <li>Clean, comfortable delivery suites</li>
+            <li>Patient-centered, evidence-based care</li>
+            <li>Affordable & accessible services</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer style="background:#f3f4f6;padding:18px 22px;border-top:1px solid #e6eaf6">
+    <div style="max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center">
+      <div style="color:#374151">
+        <strong>HEALTHFORT Lying-In Clinic</strong><br>
+        Brgy. Example, Your City · Tel: 0912 345 6789
+      </div>
+      <div style="color:#374151;font-size:13px">© <?= date('Y') ?> Healthfort Lying-In Clinic</div>
+    </div>
+  </footer>
+</body>
+</html>
